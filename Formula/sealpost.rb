@@ -1,8 +1,8 @@
 class Sealpost < Formula
   desc "Encrypt secrets and files to GitHub SSH public keys"
   homepage "https://github.com/truesysadmin/sealpost"
-  url "https://github.com/truesysadmin/sealpost/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "c5ec23acf7d1553f0d66a18014970c01e5c87b0934527511dff2bfebed4c2434"
+  url "https://github.com/truesysadmin/sealpost/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "1023cbbd095ee98f2ac09cf5017f7c03cdde955642c2764928583cdc7c593803"
   license "Apache-2.0"
 
   depends_on "age"
